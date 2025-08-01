@@ -1,0 +1,29 @@
+body{
+    background-color: whitesmoke;
+    display:flex;
+    justify-content: center;
+}
+.box{
+    animation:animateX 3s linear infinite,animateY 1s ease-out infinite alternate;
+}
+
+button{
+    cursor: pointer;
+    border-radius: 20px;
+}
+@keyframes animateX {
+    from{
+        left:0;
+    }
+    to{
+        left:calc(100% - 2rem);
+    }
+}
+@keyframes animateY {
+    from{
+        bottom: 0;
+    }
+    to{
+        bottom: calc(100% - 3rem);
+    }
+}
